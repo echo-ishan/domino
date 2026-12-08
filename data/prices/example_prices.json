@@ -1,0 +1,10 @@
+{
+  "currency": "INR",
+  "baseline": 8500000,
+  "substitute": 8100000,
+  "basis": {
+    "kind": "assumption",
+    "assumption_id": "P1",
+    "source": "Illustrative vendor quote difference (₹4,00,000 cheaper substitute) to demonstrate net domino cost"
+  }
+}

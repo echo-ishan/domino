@@ -1,0 +1,8 @@
+{
+  "title": "Heavier & higher-MCA substitute triggers structural and cable clashes",
+  "baseline": {"document": "rtaf-2015", "model": "150"},
+  "substitute": {"document": "ascend-2022", "model": "ACX 160"},
+  "site": "constraints/site_60hz.json",
+  "assumptions": "assumptions/example_assumptions.json",
+  "prices": "prices/example_prices.json"
+}

@@ -1,0 +1,18 @@
+# Secrets and local files
+.env
+.venv/
+
+# Manufacturer PDFs are fetched from the vendor's site, not committed (see docs/sources.md)
+data/documents/
+data/cache/
+
+# Run logs
+runs/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/

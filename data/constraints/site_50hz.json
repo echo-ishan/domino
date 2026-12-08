@@ -1,0 +1,33 @@
+{
+  "project_name": "Example Site — 400V/50Hz India/IEC Plant (Assumed Limits)",
+  "supply_voltage": {
+    "value": 400,
+    "unit": "V",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 400V/50Hz/3ph grid supply"}
+  },
+  "supply_frequency": {
+    "value": 50,
+    "unit": "Hz",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 400V/50Hz/3ph grid supply"}
+  },
+  "supply_phase": {
+    "value": 3,
+    "unit": "",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 400V/50Hz/3ph grid supply"}
+  },
+  "allowable_weight": {
+    "value": 4500,
+    "unit": "kg",
+    "basis": {"kind": "assumption", "assumption_id": "S2", "source": "Assumed slab limit"}
+  },
+  "cable_ampacity": {
+    "value": 400,
+    "unit": "A",
+    "basis": {"kind": "assumption", "assumption_id": "S3", "source": "Assumed feeder cable ampacity"}
+  },
+  "breaker_rating": {
+    "value": 450,
+    "unit": "A",
+    "basis": {"kind": "assumption", "assumption_id": "S4", "source": "Assumed existing MCCB rating"}
+  }
+}

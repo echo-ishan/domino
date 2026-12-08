@@ -1,0 +1,33 @@
+{
+  "project_name": "Example Site — 460V/60Hz Rooftop Chiller Plant (Assumed Limits)",
+  "supply_voltage": {
+    "value": 460,
+    "unit": "V",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 460V/60Hz/3ph North American plant feed for demo"}
+  },
+  "supply_frequency": {
+    "value": 60,
+    "unit": "Hz",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 460V/60Hz/3ph North American plant feed for demo"}
+  },
+  "supply_phase": {
+    "value": 3,
+    "unit": "",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 460V/60Hz/3ph North American plant feed for demo"}
+  },
+  "allowable_weight": {
+    "value": 4400,
+    "unit": "kg",
+    "basis": {"kind": "assumption", "assumption_id": "S2", "source": "Assumed rooftop slab limit sized for approved RTAF 150 (4,367 kg)"}
+  },
+  "cable_ampacity": {
+    "value": 310,
+    "unit": "A",
+    "basis": {"kind": "assumption", "assumption_id": "S3", "source": "Assumed existing feeder cable ampacity sized for RTAF 150 MCA (295 A)"}
+  },
+  "breaker_rating": {
+    "value": 400,
+    "unit": "A",
+    "basis": {"kind": "assumption", "assumption_id": "S4", "source": "Assumed existing MCCB rating matching RTAF 150 MOP (400 A)"}
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "project_name": "Example Site — 460V/60Hz Plant with Headroom (Assumed Limits)",
+  "supply_voltage": {
+    "value": 460,
+    "unit": "V",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 460V/60Hz/3ph plant feed"}
+  },
+  "supply_frequency": {
+    "value": 60,
+    "unit": "Hz",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 460V/60Hz/3ph plant feed"}
+  },
+  "supply_phase": {
+    "value": 3,
+    "unit": "",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 460V/60Hz/3ph plant feed"}
+  },
+  "allowable_weight": {
+    "value": 4800,
+    "unit": "kg",
+    "basis": {"kind": "assumption", "assumption_id": "S2", "source": "Assumed slab limit with structural headroom"}
+  },
+  "cable_ampacity": {
+    "value": 400,
+    "unit": "A",
+    "basis": {"kind": "assumption", "assumption_id": "S3", "source": "Assumed feeder cable ampacity"}
+  },
+  "breaker_rating": {
+    "value": 450,
+    "unit": "A",
+    "basis": {"kind": "assumption", "assumption_id": "S4", "source": "Assumed existing MCCB rating"}
+  }
+}

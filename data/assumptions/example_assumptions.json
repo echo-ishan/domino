@@ -1,0 +1,46 @@
+{
+  "delay_cost_per_day_inr": 150000,
+  "delay_cost_basis": {
+    "kind": "assumption",
+    "assumption_id": "D1",
+    "source": "Illustrative commercial site overhead / liquidated-damages rate (placeholder — replace with contract rate)"
+  },
+  "items": [
+    {
+      "id": "A1",
+      "label": "Structural steel spreader frame & slab reinforcement",
+      "check": "WEIGHT",
+      "cost_inr": 650000,
+      "days": 7,
+      "basis": {
+        "kind": "assumption",
+        "assumption_id": "A1",
+        "source": "Illustrative structural rework estimate (placeholder — replace with contractor BOQ)"
+      }
+    },
+    {
+      "id": "A2",
+      "label": "Upgrade feeder cable run from main panel to chiller",
+      "check": "ELECTRICAL_CABLE",
+      "cost_inr": 280000,
+      "days": 4,
+      "basis": {
+        "kind": "assumption",
+        "assumption_id": "A2",
+        "source": "Illustrative electrical rework estimate (placeholder — replace with electrical contractor BOQ)"
+      }
+    },
+    {
+      "id": "A3",
+      "label": "Replace MCCB breaker to match MOP",
+      "check": "ELECTRICAL_BREAKER",
+      "cost_inr": 120000,
+      "days": 2,
+      "basis": {
+        "kind": "assumption",
+        "assumption_id": "A3",
+        "source": "Illustrative switchgear rework estimate (placeholder)"
+      }
+    }
+  ]
+}

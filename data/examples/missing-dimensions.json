@@ -1,0 +1,7 @@
+{
+  "title": "Site requires access dimensions not tabulated in catalogue — INCOMPLETE hand-off",
+  "baseline": {"document": "rtaf-2015", "model": "150"},
+  "substitute": {"document": "ascend-2022", "model": "ACS 160"},
+  "site": "constraints/site_with_access.json",
+  "assumptions": "assumptions/example_assumptions.json"
+}

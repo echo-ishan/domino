@@ -1,0 +1,7 @@
+{
+  "title": "Clean swap — substitute fits every site limit",
+  "baseline": {"document": "rtaf-2015", "model": "180"},
+  "substitute": {"document": "ascend-2022", "model": "ACS 180"},
+  "site": "constraints/site_clean.json",
+  "assumptions": "assumptions/example_assumptions.json"
+}

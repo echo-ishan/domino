@@ -1,0 +1,43 @@
+{
+  "project_name": "Example Site — 460V/60Hz Plant with Tight Access (Assumed Limits)",
+  "supply_voltage": {
+    "value": 460,
+    "unit": "V",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 460V/60Hz/3ph plant feed"}
+  },
+  "supply_frequency": {
+    "value": 60,
+    "unit": "Hz",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 460V/60Hz/3ph plant feed"}
+  },
+  "supply_phase": {
+    "value": 3,
+    "unit": "",
+    "basis": {"kind": "assumption", "assumption_id": "S1", "source": "Assumed 460V/60Hz/3ph plant feed"}
+  },
+  "allowable_weight": {
+    "value": 4500,
+    "unit": "kg",
+    "basis": {"kind": "assumption", "assumption_id": "S2", "source": "Assumed slab limit"}
+  },
+  "clear_width": {
+    "value": 2200,
+    "unit": "mm",
+    "basis": {"kind": "assumption", "assumption_id": "S5", "source": "Assumed plant room double-door width"}
+  },
+  "clear_height": {
+    "value": 2500,
+    "unit": "mm",
+    "basis": {"kind": "assumption", "assumption_id": "S6", "source": "Assumed rigging corridor clear height"}
+  },
+  "cable_ampacity": {
+    "value": 400,
+    "unit": "A",
+    "basis": {"kind": "assumption", "assumption_id": "S3", "source": "Assumed feeder cable ampacity"}
+  },
+  "breaker_rating": {
+    "value": 400,
+    "unit": "A",
+    "basis": {"kind": "assumption", "assumption_id": "S4", "source": "Assumed existing MCCB rating"}
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "title": "60 Hz-only catalogue proposed for a 50 Hz site — refuses to guess (INCOMPLETE)",
+  "baseline": {"document": "rtaf-2015", "model": "150"},
+  "substitute": {"document": "ascend-2022", "model": "ACS 160"},
+  "site": "constraints/site_50hz.json",
+  "assumptions": "assumptions/example_assumptions.json"
+}
